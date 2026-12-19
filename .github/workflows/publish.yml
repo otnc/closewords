@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  id-token: write
+  id-token: write # npm trusted publishing (OIDC)
 
 jobs:
   publish:
@@ -26,6 +26,7 @@ jobs:
 
       - run: npm run test:build
 
+      # Trusted publishing (OIDC) needs npm 11.5.1 or later
+      - run: npm install -g npm@11
+
       - run: npm publish --provenance
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
