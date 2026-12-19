@@ -34,7 +34,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/otnc/closewords.git"
+    "url": "git+https://github.com/betterlib/closewords.git"
   },
   "keywords": [
     "closeword",
@@ -62,9 +62,9 @@
   "author": "otoneko.",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/otnc/closewords/issues"
+    "url": "https://github.com/betterlib/closewords/issues"
   },
-  "homepage": "https://github.com/otnc/closewords#readme",
+  "homepage": "https://github.com/betterlib/closewords#readme",
   "dependencies": {
     "fast-levenshtein": "^3.0.0",
     "jaro-winkler": "^0.2.8",
